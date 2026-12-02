@@ -63,7 +63,7 @@ I hold a Bachelor of Computer Applications (First Class, CGPA 8.11/10) from CHRI
 ## Education and recognition
 
 - **CHRIST (Deemed to be University), Delhi NCR:** Bachelor of Computer Applications, First Class, 2023 to 2026
-- **TechGenX 4.0 Hackathon:** led a team that built a full-stack recycling aggregator and won "Best Technical Solution"
+- **TechGenX 4.0 Hackathon:** led a team that built a full-stack recycling aggregator
 - **Certifications:** Databricks Generative AI Fundamentals, Intel Unnati AI Program, Delta 3.0 Full Stack Development
 
 <br>
