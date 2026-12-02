@@ -143,5 +143,17 @@ Featured Projects
 </p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top" colspan="2">
+<h3 align="center">Finsight AI</h3>
+<p>A full-stack personal finance platform with Firebase Authentication and Firestore. It tracks expenses, calculates a financial health score and shows live market data from the Polygon.io API, deployed on Vercel with a CI/CD pipeline.</p>
+<p><strong>Tech:</strong> Next.js, Firebase, Tailwind CSS, Polygon.io API</p>
+<p align="center">
+<a href="https://github.com/amoghbakshii/FinsightAI">
+<img src="https://img.shields.io/badge/GitHub-Repo-blue?style=for-the-badge&logo=github"/>
+</a>
+</p>
+</td>
+</tr>
 </table>
 </div>
