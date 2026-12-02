@@ -1,61 +1,61 @@
-<h1 align="center">Amogh Bakshi</h1>
+<div align="center">
 
-<p align="center">Security Product Engineer &nbsp;·&nbsp; Mumbai, India</p>
-
-<p align="center">
-  <a href="mailto:amoghworkofficial@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/amoghbakshii">LinkedIn</a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Amogh Bakshi, Security Product Engineer" width="100%">
+</picture>
 
 <br>
 
-I work on the cybersecurity products that regulated enterprises rely on: risk intelligence, threat detection, data pipelines, and the production systems underneath them.
+<a href="mailto:amoghworkofficial@gmail.com"><b>Email</b></a> &nbsp;&nbsp;/&nbsp;&nbsp; <a href="https://www.linkedin.com/in/amoghbakshii"><b>LinkedIn</b></a> &nbsp;&nbsp;/&nbsp;&nbsp; <a href="https://github.com/amoghbakshii"><b>GitHub</b></a>
 
-I started at QuasarCyberTech as an intern while still at university, and I now build there full time. Away from work, I make tools I would want to use myself, then try to break them before anyone else does.
+</div>
 
 <br>
 
----
+### Hello
+
+I joined QuasarCyberTech as an intern while still at university and grew into a full-time engineer there. Today I work on the cybersecurity products that regulated enterprises depend on: risk intelligence, automated threat detection, data pipelines and the production systems that keep them running.
+
+Away from work I build tools I would want to use myself, then try to break them before anyone else does.
+
+<br>
 
 ### Selected work
 
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/amoghbakshii/wardkey">Wardkey</a></h4>
-A two-factor authenticator for Chrome that keeps your codes encrypted on your own computer.
-<br><br>
-<sub>Chrome extension &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Web Crypto &nbsp;·&nbsp; WebAuthn</sub>
-</td>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/amoghbakshii/CodeSensei">CodeSensei</a></h4>
-Reviews code for performance and security across many languages.
-<br><br>
-<sub>React &nbsp;·&nbsp; Python &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; Docker</sub>
-</td>
+<td width="50%"><a href="https://github.com/amoghbakshii/wardkey">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wardkey-dark.svg">
+  <img src="assets/wardkey-light.svg" alt="Wardkey" width="100%">
+</picture>
+</a></td>
+<td width="50%"><a href="https://github.com/amoghbakshii/CodeSensei">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/codesensei-dark.svg">
+  <img src="assets/codesensei-light.svg" alt="CodeSensei" width="100%">
+</picture>
+</a></td>
 </tr>
 </table>
-
----
-
-### Skills
-
-| | |
-| :-- | :-- |
-| **Languages** | Python, Java, JavaScript, TypeScript, SQL, Bash |
-| **Build** | FastAPI, React, Next.js, Node.js, Express, REST, OAuth2 |
-| **Data** | PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firestore |
-| **Security** | SIEM concepts, vulnerability management, WAF, OWASP, MITRE ATT&CK, TLS |
-| **Infrastructure** | Linux, NGINX, Docker, Kubernetes, Git, CI/CD, AWS, Vercel |
-
----
-
-### Background
-
-**CHRIST (Deemed to be University)**, Bachelor of Computer Applications, First Class, 2023 to 2026<br>
-**TechGenX 4.0 Hackathon**, led a team that built a full-stack recycling aggregator<br>
-**Certifications**, Databricks Generative AI Fundamentals, Intel Unnati AI Program, Delta 3.0 Full Stack Development
+</div>
 
 <br>
 
-<p align="center"><sub>amoghworkofficial@gmail.com</sub></p>
+### Toolbox
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" alt="Technical skills" width="100%">
+</picture>
+
+<br>
+
+### Background
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/background-dark.svg">
+  <img src="assets/background-light.svg" alt="Education, recognition and certifications" width="100%">
+</picture>
