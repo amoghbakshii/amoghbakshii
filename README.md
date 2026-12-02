@@ -1,75 +1,61 @@
-<div align="center">
+<h1 align="center">Amogh Bakshi</h1>
 
-<img src="assets/banner.svg" alt="Amogh Bakshi, Security Product Engineer" width="100%">
+<p align="center">Security Product Engineer &nbsp;·&nbsp; Mumbai, India</p>
 
-<br>
-
-<a href="mailto:amoghworkofficial@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://www.linkedin.com/in/amoghbakshii"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-</div>
+<p align="center">
+  <a href="mailto:amoghworkofficial@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/amoghbakshii">LinkedIn</a>
+</p>
 
 <br>
 
-## Hi, I'm Amogh
+I work on the cybersecurity products that regulated enterprises rely on: risk intelligence, threat detection, data pipelines, and the production systems underneath them.
 
-> *I build software that protects other software.*
-
-I'm a Security Product Engineer from Mumbai. I joined QuasarCyberTech as an intern while I was still studying, and grew into a full-time role building the cybersecurity products that regulated enterprises depend on: risk intelligence, automated threat detection, data pipelines, and the production systems that keep them running.
-
-Outside of work I build tools I would want to use myself, then attack them the way a real intruder would and fix what I find. It is the only honest way to trust a security product.
-
-**What I care about**
-
-- **Security people will actually use.** The best protection is the kind nobody turns off.
-- **Breaking it before someone else does.** Threat-model first, then build.
-- **Knowing what's underneath.** From the cipher to the Linux box it runs on, I like understanding the whole stack.
-
-I hold a Bachelor of Computer Applications (First Class, CGPA 8.11/10) from CHRIST (Deemed to be University).
+I started at QuasarCyberTech as an intern while still at university, and I now build there full time. Away from work, I make tools I would want to use myself, then try to break them before anyone else does.
 
 <br>
 
-## Featured projects
+---
 
-<div align="center">
+### Selected work
+
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/amoghbakshii/wardkey"><img src="assets/wardkey.svg" alt="Wardkey" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/amoghbakshii/CodeSensei"><img src="assets/codesensei.svg" alt="CodeSensei" width="100%"></a></td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/amoghbakshii/wardkey">Wardkey</a></h4>
+A two-factor authenticator for Chrome that keeps your codes encrypted on your own computer.
+<br><br>
+<sub>Chrome extension &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Web Crypto &nbsp;·&nbsp; WebAuthn</sub>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/amoghbakshii/CodeSensei">CodeSensei</a></h4>
+Reviews code for performance and security across many languages.
+<br><br>
+<sub>React &nbsp;·&nbsp; Python &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; Docker</sub>
+</td>
 </tr>
 </table>
-</div>
+
+---
+
+### Skills
+
+| | |
+| :-- | :-- |
+| **Languages** | Python, Java, JavaScript, TypeScript, SQL, Bash |
+| **Build** | FastAPI, React, Next.js, Node.js, Express, REST, OAuth2 |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firestore |
+| **Security** | SIEM concepts, vulnerability management, WAF, OWASP, MITRE ATT&CK, TLS |
+| **Infrastructure** | Linux, NGINX, Docker, Kubernetes, Git, CI/CD, AWS, Vercel |
+
+---
+
+### Background
+
+**CHRIST (Deemed to be University)**, Bachelor of Computer Applications, First Class, 2023 to 2026<br>
+**TechGenX 4.0 Hackathon**, led a team that built a full-stack recycling aggregator<br>
+**Certifications**, Databricks Generative AI Fundamentals, Intel Unnati AI Program, Delta 3.0 Full Stack Development
 
 <br>
 
-## Technical skills
-
-<div align="center">
-<table width="100%">
-<tr>
-<td align="center" width="33%"><strong>Languages</strong><br><br><img src="https://skillicons.dev/icons?i=python,java,js,ts,bash" alt="Python, Java, JavaScript, TypeScript, Bash"/><br><sub>and SQL</sub></td>
-<td align="center" width="33%"><strong>Frameworks and APIs</strong><br><br><img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs,express" alt="FastAPI, React, Next.js, Node.js, Express"/><br><sub>REST APIs, OAuth2</sub></td>
-<td align="center" width="33%"><strong>Databases</strong><br><br><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,firebase" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firebase"/></td>
-</tr>
-<tr>
-<td align="center"><strong>Infrastructure and DevOps</strong><br><br><img src="https://skillicons.dev/icons?i=linux,nginx,docker,kubernetes,git,aws,vercel" alt="Linux, NGINX, Docker, Kubernetes, Git, AWS, Vercel"/><br><sub>CI/CD</sub></td>
-<td align="center" colspan="2"><strong>Security</strong><br><br>SIEM concepts · Vulnerability management · Web application firewalls<br>OWASP · MITRE ATT&amp;CK · TLS</td>
-</tr>
-</table>
-</div>
-
-<br>
-
-## Education and recognition
-
-- **CHRIST (Deemed to be University), Delhi NCR:** Bachelor of Computer Applications, First Class, 2023 to 2026
-- **TechGenX 4.0 Hackathon:** led a team that built a full-stack recycling aggregator
-- **Certifications:** Databricks Generative AI Fundamentals, Intel Unnati AI Program, Delta 3.0 Full Stack Development
-
-<br>
-
-<div align="center">
-
-[amoghworkofficial@gmail.com](mailto:amoghworkofficial@gmail.com) · [linkedin.com/in/amoghbakshii](https://www.linkedin.com/in/amoghbakshii)
-
-</div>
+<p align="center"><sub>amoghworkofficial@gmail.com</sub></p>
