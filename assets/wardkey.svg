@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="280" viewBox="0 0 620 280" role="img" aria-label="Wardkey">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1124"/><stop offset="1" stop-color="#162047"/></linearGradient>
+<linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a46a"/><stop offset="1" stop-color="#c8642c"/></linearGradient>
+<radialGradient id="gl" cx=".85" cy=".3" r=".6"><stop offset="0" stop-color="#de8a50" stop-opacity=".25"/><stop offset="1" stop-color="#de8a50" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="620" height="280" rx="18" fill="url(#bg)"/><rect width="620" height="280" rx="18" fill="url(#gl)"/>
+<rect x=".75" y=".75" width="618.5" height="278.5" rx="17.5" fill="none" stroke="#2d3964"/>
+<text x="36" y="52" fill="#de8a50" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="3.5">CHROME EXTENSION</text>
+<text x="34" y="92" fill="#efe9df" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-.8">Wardkey</text>
+<text x="36" y="118" fill="#aeb6d0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17">A private two-factor authenticator that fills</text><text x="36" y="144" fill="#aeb6d0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17">one-time codes into sign-in pages. Encrypted</text><text x="36" y="170" fill="#aeb6d0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17">on your computer. No server, no account.</text>
+<rect x="36" y="222" width="116" height="28" rx="14" fill="#1b2548" stroke="#2d3964"/><text x="94" y="241" text-anchor="middle" fill="#efe9df" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Manifest V3</text><rect x="160.2" y="222" width="108" height="28" rx="14" fill="#1b2548" stroke="#2d3964"/><text x="214" y="241" text-anchor="middle" fill="#efe9df" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="600">JavaScript</text><rect x="276.2" y="222" width="108" height="28" rx="14" fill="#1b2548" stroke="#2d3964"/><text x="330" y="241" text-anchor="middle" fill="#efe9df" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Web Crypto</text><rect x="392.2" y="222" width="92" height="28" rx="14" fill="#1b2548" stroke="#2d3964"/><text x="438" y="241" text-anchor="middle" fill="#efe9df" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="600">WebAuthn</text>
+</svg>
