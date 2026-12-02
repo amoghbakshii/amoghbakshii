@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Amogh Bakshi, Security Product Engineer">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1124"/><stop offset="1" stop-color="#162047"/></linearGradient>
-<linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a46a"/><stop offset="1" stop-color="#c8642c"/></linearGradient>
-<radialGradient id="gl" cx=".85" cy=".3" r=".6"><stop offset="0" stop-color="#de8a50" stop-opacity=".25"/><stop offset="1" stop-color="#de8a50" stop-opacity="0"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090d12"/><stop offset="1" stop-color="#0f1a22"/></linearGradient>
+<linearGradient id="tl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34e0b0"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<radialGradient id="gl" cx=".82" cy=".5" r=".55"><stop offset="0" stop-color="#22d3a6" stop-opacity=".16"/><stop offset="1" stop-color="#22d3a6" stop-opacity="0"/></radialGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34e0b0" stop-opacity="0"/><stop offset="1" stop-color="#34e0b0" stop-opacity=".45"/></linearGradient>
 </defs>
-<style>.r{fill:none;stroke:#2d3964;stroke-opacity:.5;stroke-width:1.2;animation:p 5s ease-in-out infinite}@keyframes p{0%,100%{stroke-opacity:.18}50%{stroke-opacity:.8}}</style>
+<style>.s{animation:r 7s linear infinite}@keyframes r{to{transform:rotate(360deg)}}.b{animation:q 7s ease-in-out infinite}@keyframes q{0%,100%{opacity:.15}20%{opacity:1}}</style>
 <rect width="1280" height="360" rx="22" fill="url(#bg)"/><rect width="1280" height="360" rx="22" fill="url(#gl)"/>
-<circle cx="1030" cy="170" r="90" class="r" style="animation-delay:0.0s"/><circle cx="1030" cy="170" r="135" class="r" style="animation-delay:0.6s"/><circle cx="1030" cy="170" r="180" class="r" style="animation-delay:1.2s"/><circle cx="1030" cy="170" r="225" class="r" style="animation-delay:1.7999999999999998s"/><circle cx="1030" cy="170" r="270" class="r" style="animation-delay:2.4s"/><circle cx="1030" cy="170" r="315" class="r" style="animation-delay:3.0s"/>
-<rect x=".75" y=".75" width="1278.5" height="358.5" rx="21.5" fill="none" stroke="#2d3964"/>
-<g transform="translate(88 78)" fill="none" stroke="url(#cu)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="12"/><path d="M30 18h42M58 18v11M71 18v8"/></g>
-<text x="190" y="108" fill="#de8a50" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="20" font-weight="700" letter-spacing="6">SECURITY PRODUCT ENGINEER</text>
-<text x="86" y="206" fill="#efe9df" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-2">Amogh Bakshi</text>
-<text x="88" y="262" fill="#aeb6d0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24">Building and securing enterprise cybersecurity products.</text>
-<g transform="translate(88 290)" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#8e98b8"><circle cx="6" cy="9" r="4" fill="#de8a50"/><text x="22" y="14" letter-spacing="1.5">MUMBAI, INDIA</text></g>
+<g clip-path="url(#c)"><clipPath id="c"><rect width="1280" height="360" rx="22"/></clipPath><circle cx="1030" cy="180" r="60" fill="none" stroke="#1f3a44" stroke-width="1.2"/><circle cx="1030" cy="180" r="120" fill="none" stroke="#1f3a44" stroke-width="1.2"/><circle cx="1030" cy="180" r="180" fill="none" stroke="#1f3a44" stroke-width="1.2"/><circle cx="1030" cy="180" r="240" fill="none" stroke="#1f3a44" stroke-width="1.2"/><path d="M780 180H1280M1030 -70V430" stroke="#1f3a44" stroke-width="1.2"/><g class="s" style="transform-origin:1030px 180px"><path d="M1030 180L1270 180A240 240 0 0 0 1238 60Z" fill="url(#sw)"/></g><circle cx="1110" cy="110" r="5" fill="#34e0b0" class="b" style="animation-delay:0s"/><circle cx="960" cy="250" r="5" fill="#34e0b0" class="b" style="animation-delay:1.4s"/><circle cx="1150" cy="240" r="5" fill="#34e0b0" class="b" style="animation-delay:2.6s"/><circle cx="1000" cy="95" r="5" fill="#34e0b0" class="b" style="animation-delay:3.4s"/></g>
+<rect x=".75" y=".75" width="1278.5" height="358.5" rx="21.5" fill="none" stroke="#1f3a44"/>
+<text x="88" y="104" fill="#34e0b0" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="19" font-weight="700" letter-spacing="6">&gt; SECURITY PRODUCT ENGINEER</text>
+<text x="86" y="204" fill="#f1f5f9" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-2">Amogh Bakshi</text>
+<rect x="90" y="226" width="96" height="5" rx="2.5" fill="url(#tl)"/>
+<text x="88" y="276" fill="#94a3b8" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24">Building and securing enterprise cybersecurity products.</text>
+<g transform="translate(88 304)" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#64748b"><circle cx="6" cy="9" r="4" fill="#34e0b0"/><text x="22" y="14" letter-spacing="1.5">MUMBAI, INDIA</text></g>
 </svg>

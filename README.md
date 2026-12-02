@@ -17,7 +17,7 @@
 
 I'm a Security Product Engineer from Mumbai. I joined QuasarCyberTech as an intern while I was still studying, and grew into a full-time role building the cybersecurity products that regulated enterprises depend on: risk intelligence, automated threat detection, data pipelines, and the production systems that keep them running.
 
-Outside of work I build tools I would want to use myself. My latest is **Wardkey**, a two-factor authenticator for Chrome. Once it worked, I attacked it the way a real intruder would, found the weak spots and fixed them, because the only way to trust a security product is to try to break it first.
+Outside of work I build tools I would want to use myself, then attack them the way a real intruder would and fix what I find. It is the only honest way to trust a security product.
 
 **What I care about**
 
