@@ -11,9 +11,21 @@
 
 <br>
 
-## About
+## Hi, I'm Amogh
 
-Security Product Engineer at QuasarCyberTech, with a Bachelor of Computer Applications (First Class, CGPA 8.11/10) from CHRIST (Deemed to be University). Over a year of experience building and operating enterprise cybersecurity products, across cyber risk intelligence, automated threat detection, data pipelines, full-stack development and production deployment.
+> *I build software that protects other software.*
+
+I'm a Security Product Engineer from Mumbai. I joined QuasarCyberTech as an intern while I was still studying, and grew into a full-time role building the cybersecurity products that regulated enterprises depend on: risk intelligence, automated threat detection, data pipelines, and the production systems that keep them running.
+
+Outside of work I build tools I would want to use myself. My latest is **Wardkey**, a two-factor authenticator for Chrome. Once it worked, I attacked it the way a real intruder would, found the weak spots and fixed them, because the only way to trust a security product is to try to break it first.
+
+**What I care about**
+
+- **Security people will actually use.** The best protection is the kind nobody turns off.
+- **Breaking it before someone else does.** Threat-model first, then build.
+- **Knowing what's underneath.** From the cipher to the Linux box it runs on, I like understanding the whole stack.
+
+I hold a Bachelor of Computer Applications (First Class, CGPA 8.11/10) from CHRIST (Deemed to be University).
 
 <br>
 
